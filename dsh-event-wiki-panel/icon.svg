@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Event wiki panel">
+  <rect width="48" height="48" rx="12" fill="#2F6F5E"/>
+  <path d="M14 12v24" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="14" cy="12" r="3.2" fill="#FFFFFF"/>
+  <circle cx="14" cy="24" r="3.2" fill="#FFFFFF"/>
+  <circle cx="14" cy="36" r="3.2" fill="#FFFFFF"/>
+  <path d="M14 12h6.5M14 24h6.5M14 36h6.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.5"/>
+  <rect x="20.5" y="8.4" width="15" height="7.2" rx="2.4" fill="#FFFFFF" opacity="0.92"/>
+  <rect x="20.5" y="20.4" width="15" height="7.2" rx="2.4" fill="#FFFFFF" opacity="0.92"/>
+  <rect x="20.5" y="32.4" width="15" height="7.2" rx="2.4" fill="#FFFFFF" opacity="0.92"/>
+</svg>

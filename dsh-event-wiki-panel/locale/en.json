@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Event wiki panel",
+    "description": "Adds a left-sidebar panel that shows the event-centric experience wiki as an event tree with sub-events and their status.",
+    "detail": "docs/DETAIL.md"
+  }
+}

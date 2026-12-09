@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Event wiki",
+    "description": "Connects the local event-wiki-mcp server so the agent can read and write an event-centric experience wiki: event trees, sub-events, signed-off outcomes, and skills distilled from past work.",
+    "detail": "docs/DETAIL.md"
+  }
+}

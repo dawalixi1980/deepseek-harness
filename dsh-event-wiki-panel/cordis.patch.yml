@@ -1,0 +1,4 @@
+# Bundle layer contributed by the event-wiki panel.
+- insert:
+    - id: event-wiki-panel
+      name: '@local/event-wiki-panel'

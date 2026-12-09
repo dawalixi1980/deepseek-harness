@@ -1,0 +1,16 @@
+# 三处本机路径 —— 换机器时按需修改：
+#   command       node 可执行文件（绝对路径最稳，Electron 进程的 PATH 不一定是你的 PATH）
+#   args[0]       服务端脚本 renmeatten/server.mjs
+#   cwd           服务端工作目录
+- insert:
+    - id: event-wiki-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: eventwiki
+        transport: stdio
+        command: 'F:\node.js\node.exe'
+        args:
+          - 'D:\桌面\50-agent空间\renmeatten\server.mjs'
+        cwd: 'D:\桌面\50-agent空间\renmeatten'
+        startupTimeoutMs: 20000
+        failOnStartupError: true

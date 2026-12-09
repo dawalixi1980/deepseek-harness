@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "事件经验库",
+    "description": "接入本地 event-wiki-mcp 服务，让智能体读写事件中心经验库：事件树、子事件、结果签收，以及从过往工作中沉淀的技能。",
+    "detail": "docs/DETAIL.md"
+  }
+}
